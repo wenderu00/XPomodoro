@@ -1,0 +1,7 @@
+{
+  "status": "no-ar",
+  "nome": "XPomodoro",
+  "descricao": "Timer pomodoro com o ciclo de feedback do Extreme Programming: feedback por ciclo, retrospectiva e XP.",
+  "tags": ["produtividade"],
+  "slug": "xpomodoro"
+}
