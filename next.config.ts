@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 // O GitHub Pages serve o app em /XPomodoro; em desenvolvimento ele fica na raiz.
-// A imagem da VPS define NEXT_PUBLIC_BASE_PATH=/xpomodoro (ver .github/workflows/docker.yml).
+// A imagem da VPS define NEXT_PUBLIC_BASE_PATH vazio: o app fica na raiz de
+// https://xpomodoro.marciowendell.com.br (ver .github/workflows/docker.yml).
 const basePath =
   process.env.NEXT_PUBLIC_BASE_PATH ?? (process.env.NODE_ENV === "production" ? "/XPomodoro" : "");
 
