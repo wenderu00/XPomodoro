@@ -1,6 +1,6 @@
 # XPomodoro com o @mw/ui
 
-A UI usa o design system [@mw/ui](https://wenderu00.github.io/mwds/), instalado pelo registry publicado (`npx shadcn@latest add @marcio/<item>`). Os componentes ficam em `src/components/ui/` e só usam tokens: `--color-*: initial` no `globals.css` apaga a paleta padrão do Tailwind.
+A UI usa o design system [@mw/ui](https://mwds.marciowendell.com.br/), instalado pelo registry publicado (`npx shadcn@latest add @marcio/<item>`). Os componentes ficam em `src/components/ui/` e só usam tokens: `--color-*: initial` no `globals.css` apaga a paleta padrão do Tailwind.
 
 ## Mapeamento
 
