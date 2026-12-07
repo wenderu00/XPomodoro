@@ -9,3 +9,7 @@ node_modules
 *.tsbuildinfo
 next-env.d.ts
 /coverage
+
+# playwright
+/test-results/
+/playwright-report/
