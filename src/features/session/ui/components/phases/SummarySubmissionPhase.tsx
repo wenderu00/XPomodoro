@@ -21,6 +21,7 @@ export const SummarySubmissionPhase = ({ onSubmit }: { onSubmit: (t: string) => 
           onChange={(e) => setSummaryText(e.target.value)}
           placeholder="Ex.: terminei a UI e testei as funcionalidades principais"
           rows={5}
+          data-clarity-mask="true"
         />
       </FormField>
 

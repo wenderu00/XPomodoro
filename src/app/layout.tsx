@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { Bricolage_Grotesque, IBM_Plex_Mono, IBM_Plex_Sans } from 'next/font/google';
 import { ThemeScript } from '@/components/ui/theme-toggle';
+import { Clarity } from '@/components/ui/clarity';
+import { AppFooter } from '@/features/session/ui/components/AppFooter';
 import { AppHeader } from '@/features/session/ui/components/AppHeader';
 import { Providers } from './providers';
 import './globals.css';
@@ -32,8 +34,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <main id="conteudo" className="flex flex-1 flex-col">
               {children}
             </main>
+            <AppFooter />
           </div>
         </Providers>
+        <Clarity id="zpkrnsxgcx" dominio="xpomodoro.marciowendell.com.br" />
       </body>
     </html>
   );
